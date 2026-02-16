@@ -7,8 +7,8 @@ Instructor: Washington Valencia
 ENTER STUDENT INFORMATION HERE 
 ==========================================
 CCTB project DevOps course
-STUDENT NAME: 
-STUDENT ID:
+STUDENT NAME: Leonardo Mingotti
+STUDENT ID: CT1004945
 SQAC114
 ==========================================
 
@@ -151,9 +151,14 @@ function AddGroupMember(lastName, firstName) {
 * 
 */
 function RemoveGroupMember() {
-
-	throw "ERROR! You must work in this function before to send to Staging Environment!";
-
+    
+    if (membersLst.selectedIndex !== -1) {
+        
+        membersLst.remove(membersLst.selectedIndex);
+    } else {
+        
+        throw "Please select a member from the list to remove.";
+    }
 }
 
 /*
